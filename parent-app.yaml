@@ -6,9 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    # IMPORTANT: Replace this URL with the Git URL of your repository where these files are stored.
-    # For example: https://github.com/<your-username>/app-of-apps-repo.git
-    repoURL: https://896d9e96c55c3168fcb858c7d1225177-3000.maxwell.assessments.scaler.com/john_doe/app-of-apps-repo.git
+    repoURL: https://36bf0d1b091035d5a5410c9e8b440a9d-3000.maxwell.assessments.scaler.com/john_doe/app-of-apps-repo.git
     targetRevision: HEAD
     path: .
     directory:
